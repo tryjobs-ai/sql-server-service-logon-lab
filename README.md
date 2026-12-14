@@ -1,4 +1,4 @@
-# Lab 41 — Troubleshoot a service that won't start
+# SQL Server Service Logon Lab
 
 A business application is down because its database service won't start. The service is real (Microsoft SQL Server Express), and so are the causes: a Group Policy that removed a user right, and a password rotation that only got halfway.
 

@@ -1,4 +1,4 @@
-# Lab 41 solutions
+# SQL Server Service Logon Lab Solutions
 
 **Spoilers.** Try each ticket first. The point is the investigation, not the answer.
 

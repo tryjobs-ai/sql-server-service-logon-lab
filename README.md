@@ -4,6 +4,8 @@ A business application is down because its database service won't start. The ser
 
 You deploy a small Active Directory environment in your own Azure subscription: a domain controller, **DC01**, and a member server, **APP01**. A script breaks something in one of 2 ways. Each break comes with a ticket. You investigate with the same tools admins use at work, fix the cause, and run a verifier that reports `PASS` or `FAIL`.
 
+Looking to move beyond help desk? Get early access to Jobs AI at [tryjobs.work](https://tryjobs.work).
+
 ## What you'll learn
 
 - **Services log on as an account.** SQL Server here runs as the domain account `CORP\svc_sql`. If that logon fails, the service can't start: **error 1069**, "The service did not start due to a logon failure."
